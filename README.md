@@ -42,7 +42,7 @@ A beállítások felülete magyarul a `po/hu.po` fordításból jelenik meg.
 
 ```bash
 packaging/arch/build.sh
-sudo pacman -U dist/gnome-shell-extension-thiefswitch-1-1-any.pkg.tar.zst
+sudo pacman -U dist/gnome-shell-extension-thiefswitch-1.2-1-any.pkg.tar.zst
 gnome-extensions enable thiefswitch@gabeszm
 ```
 
@@ -54,7 +54,7 @@ A csomag rendszerszintű kiegészítőként telepít:
 - a fordítás: `/usr/share/locale/hu/LC_MESSAGES/thiefswitch.mo`;
 - a licenc: `/usr/share/licenses/gnome-shell-extension-thiefswitch/LICENSE`.
 
-Új verzió kiadásakor a `metadata.json` `version` mezőjét és a `PKGBUILD` `pkgver` értékét együtt kell emelni; ha eltérnek, a `build.sh` hibával leáll.
+Új verzió kiadásakor a `metadata.json` `version-name` mezőjét (pl. `1.2`) és a `PKGBUILD` `pkgver` értékét együtt kell emelni; ha eltérnek, a `build.sh` hibával leáll.
 
 ### Felhasználói telepítés zipből
 

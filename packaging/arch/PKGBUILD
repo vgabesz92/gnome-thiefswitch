@@ -5,14 +5,14 @@
 
 pkgname=gnome-shell-extension-thiefswitch
 _uuid=thiefswitch@gabeszm
-pkgver=1
+pkgver=1.2
 pkgrel=1
 pkgdesc="Alt+Tab switcher tinted with the dominant color of each application's icon"
 arch=('any')
 license=('MIT')
 depends=('gnome-shell>=1:51')
 source=("thiefswitch-$pkgver.tar.gz")
-sha256sums=('96f370ced1c86600ed86812b41f11f8c66bf2ada01f814856fb7632d45463f1e')
+sha256sums=('378eb32c7b8292095d06eb712d6016ff9cfe55731bfcfa85bd47fa9fe445f196')
 
 build() {
     cd "thiefswitch-$pkgver"

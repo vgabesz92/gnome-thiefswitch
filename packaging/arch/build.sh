@@ -7,10 +7,10 @@ here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 root=$(cd "$here/../.." && pwd)
 dist="$root/dist"
 
-# The package version follows the extension version in metadata.json.
-pkgver=$(grep -oP '"version":\s*\K[0-9]+' "$root/metadata.json")
+# The package version follows version-name in metadata.json.
+pkgver=$(grep -oP '"version-name":\s*"\K[^"]+' "$root/metadata.json")
 if ! grep -qx "pkgver=$pkgver" "$here/PKGBUILD"; then
-    echo "PKGBUILD pkgver does not match metadata.json version ($pkgver)" >&2
+    echo "PKGBUILD pkgver does not match metadata.json version-name ($pkgver)" >&2
     exit 1
 fi
 
