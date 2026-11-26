@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: thiefswitch\n"
-"PO-Revision-Date: 2026-11-26 21:50+0100\n"
+"PO-Revision-Date: 2026-11-26 22:10+0100\n"
 "Last-Translator: gabeszm <vgabesz@icloud.com>\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -154,3 +154,30 @@ msgstr "Csak az aktuális munkaterület"
 
 msgid "The application switcher only shows applications with windows on the active workspace"
 msgstr "Az alkalmazásváltó csak azokat az alkalmazásokat mutatja, amelyeknek ablaka van az aktív munkaterületen"
+
+msgid "About"
+msgstr "Névjegy"
+
+msgid "Version %s"
+msgstr "Verzió: %s"
+
+msgid "Alt+Tab switcher that takes the color of the selected application’s icon."
+msgstr "Alt+Tab váltó, amely a kijelölt alkalmazás ikonjának színét veszi fel."
+
+msgid "Source code"
+msgstr "Forráskód"
+
+msgid "Report an issue"
+msgstr "Hibajelentés"
+
+msgid "License"
+msgstr "Licenc"
+
+msgid "MIT License"
+msgstr "MIT-licenc"
+
+msgid "Acknowledgements"
+msgstr "Köszönetnyilvánítás"
+
+msgid "The color extraction is a GJS port of these MIT licensed projects."
+msgstr "A színkinyerés ezeknek az MIT-licencű projekteknek a GJS-portja."

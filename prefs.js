@@ -95,5 +95,57 @@ export default class ThiefSwitchPreferences extends ExtensionPreferences {
             _('The previously used application or window is selected. When off, the current one stays selected.'));
         switchRow(behavior, 'current-workspace-only', _('Current workspace only'),
             _('The application switcher only shows applications with windows on the active workspace'));
+
+        this._addAboutPage(window);
+    }
+
+    _addAboutPage(window) {
+        const page = new Adw.PreferencesPage({title: _('About'), icon_name: 'help-about-symbolic'});
+        window.add(page);
+
+        const header = new Gtk.Box({
+            orientation: Gtk.Orientation.VERTICAL,
+            spacing: 6,
+            margin_top: 12,
+            margin_bottom: 12,
+        });
+        header.append(new Gtk.Image({icon_name: 'focus-windows-symbolic', pixel_size: 64, margin_bottom: 6}));
+        header.append(new Gtk.Label({label: this.metadata.name, css_classes: ['title-1']}));
+        header.append(new Gtk.Label({
+            label: _('Version %s').replace('%s', this.metadata['version-name'] ?? this.metadata.version),
+            css_classes: ['dim-label'],
+        }));
+        header.append(new Gtk.Label({
+            label: _('Alt+Tab switcher that takes the color of the selected application’s icon.'),
+            wrap: true,
+            justify: Gtk.Justification.CENTER,
+            margin_top: 6,
+        }));
+        header.append(new Gtk.Label({label: '© 2026 gabeszm', css_classes: ['dim-label', 'caption']}));
+        const headerGroup = new Adw.PreferencesGroup();
+        headerGroup.add(header);
+        page.add(headerGroup);
+
+        const linkRow = (parent, title, subtitle, uri) => {
+            const row = new Adw.ActionRow({title, subtitle, activatable: true});
+            row.add_suffix(new Gtk.Image({icon_name: 'adw-external-link-symbolic'}));
+            row.connect('activated', () => new Gtk.UriLauncher({uri}).launch(window, null, null));
+            parent.add(row);
+        };
+
+        const url = this.metadata.url;
+        const project = new Adw.PreferencesGroup();
+        linkRow(project, _('Source code'), url, url);
+        linkRow(project, _('Report an issue'), `${url}/issues`, `${url}/issues`);
+        linkRow(project, _('License'), _('MIT License'), `${url}/blob/main/LICENSE`);
+        page.add(project);
+
+        const thanks = new Adw.PreferencesGroup({
+            title: _('Acknowledgements'),
+            description: _('The color extraction is a GJS port of these MIT licensed projects.'),
+        });
+        linkRow(thanks, 'Color Thief', '© 2015 Lokesh Dhakar', 'https://github.com/lokesh/color-thief');
+        linkRow(thanks, 'quantize', '© 2014 Olivier Lesnicki', 'https://github.com/lokesh/quantize');
+        page.add(thanks);
     }
 }

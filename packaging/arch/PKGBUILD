@@ -12,7 +12,7 @@ arch=('any')
 license=('MIT')
 depends=('gnome-shell>=1:51')
 source=("thiefswitch-$pkgver.tar.gz")
-sha256sums=('e4c6bee6497aae2aed2c7f08b949a7e2624deb7bd1608101a93ecf5c3ab3da71')
+sha256sums=('96f370ced1c86600ed86812b41f11f8c66bf2ada01f814856fb7632d45463f1e')
 
 build() {
     cd "thiefswitch-$pkgver"

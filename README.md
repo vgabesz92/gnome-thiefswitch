@@ -17,6 +17,7 @@ GNOME Shell 51-en tesztelve. Az alkalmazásváltót (`switch-applications`) és 
 - Váltóablak: ragyogás és mérete, háttér színerőssége, keretvastagság, sarokkerekítés, belső margó.
 - Kártyák: a kijelölt kártya ragyogása és átlátszatlansága, kártyaméret, ikonméret, térköz. Kis kártyánál a felirat és az ikon kisebb lesz.
 - Működés: megnyitáskor az előző elem legyen-e kijelölve (ez a GNOME alapviselkedése; kikapcsolva az aktuális marad kijelölve), és az alkalmazásváltó csak az aktív munkaterület alkalmazásait mutassa-e. Az ablakváltó a GNOME saját `org.gnome.shell.window-switcher current-workspace-only` beállítását követi.
+- Névjegy: verzió, a forráskód, a hibajelentés és a licenc linkje, valamint a Color Thief és a quantize szerzői.
 
 A beállítások felülete magyarul a `po/hu.po` fordításból jelenik meg.
 

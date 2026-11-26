@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: thiefswitch\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 20:56+0100\n"
+"POT-Creation-Date: 2026-11-26 22:06+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -150,7 +150,8 @@ msgid "Card and icon size"
 msgstr ""
 
 #: prefs.js:86
-msgid "On small cards the label, the paddings and the icon shrink to fit the card."
+msgid ""
+"On small cards the label, the paddings and the icon shrink to fit the card."
 msgstr ""
 
 #: prefs.js:87
@@ -198,7 +199,9 @@ msgid "Select the previous item on open"
 msgstr ""
 
 #: prefs.js:95
-msgid "The previously used application or window is selected. When off, the current one stays selected."
+msgid ""
+"The previously used application or window is selected. When off, the current "
+"one stays selected."
 msgstr ""
 
 #: prefs.js:96
@@ -206,5 +209,45 @@ msgid "Current workspace only"
 msgstr ""
 
 #: prefs.js:97
-msgid "The application switcher only shows applications with windows on the active workspace"
+msgid ""
+"The application switcher only shows applications with windows on the active "
+"workspace"
+msgstr ""
+
+#: prefs.js:103
+msgid "About"
+msgstr ""
+
+#: prefs.js:115
+#, javascript-format
+msgid "Version %s"
+msgstr ""
+
+#: prefs.js:119
+msgid ""
+"Alt+Tab switcher that takes the color of the selected application’s icon."
+msgstr ""
+
+#: prefs.js:138
+msgid "Source code"
+msgstr ""
+
+#: prefs.js:139
+msgid "Report an issue"
+msgstr ""
+
+#: prefs.js:140
+msgid "License"
+msgstr ""
+
+#: prefs.js:140
+msgid "MIT License"
+msgstr ""
+
+#: prefs.js:144
+msgid "Acknowledgements"
+msgstr ""
+
+#: prefs.js:145
+msgid "The color extraction is a GJS port of these MIT licensed projects."
 msgstr ""
