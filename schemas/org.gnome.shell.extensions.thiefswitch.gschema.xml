@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="thiefswitch">
+    <schema id="org.gnome.shell.extensions.thiefswitch" path="/org/gnome/shell/extensions/thiefswitch/">
+        <key name="color-mode" type="s">
+            <choices>
+                <choice value="all"/>
+                <choice value="card-only"/>
+                <choice value="container-only"/>
+            </choices>
+            <default>'all'</default>
+            <summary>Colorization Mode</summary>
+            <description>'all': Colorize both popup container and active card; 'card-only': Only colorize active card; 'container-only': Only colorize container background and glow.</description>
+        </key>
+        <key name="container-glow" type="b">
+            <default>true</default>
+            <summary>Container Glow</summary>
+            <description>Enable neon ambient glow around the Alt-Tab popup container matching the active app color.</description>
+        </key>
+        <key name="container-glow-size" type="i">
+            <range min="0" max="60"/>
+            <default>20</default>
+            <summary>Container Glow Size</summary>
+            <description>Radius of the outer glow around the switcher popup in pixels.</description>
+        </key>
+        <key name="container-bg-opacity" type="d">
+            <range min="0.0" max="1.0"/>
+            <default>0.45</default>
+            <summary>Container Background Opacity</summary>
+            <description>Opacity of the active app color tint applied to the switcher background.</description>
+        </key>
+        <key name="container-border-width" type="i">
+            <range min="0" max="8"/>
+            <default>2</default>
+            <summary>Container Border Width</summary>
+            <description>Thickness of the colored container border in pixels.</description>
+        </key>
+        <key name="container-border-radius" type="i">
+            <range min="8" max="48"/>
+            <default>24</default>
+            <summary>Container Border Radius</summary>
+            <description>Corner roundness of the main switcher container.</description>
+        </key>
+        <key name="container-padding" type="i">
+            <range min="4" max="48"/>
+            <default>12</default>
+            <summary>Container Padding</summary>
+            <description>Internal padding of the switcher container in pixels.</description>
+        </key>
+        <key name="card-width" type="i">
+            <range min="60" max="300"/>
+            <default>110</default>
+            <summary>Card Width</summary>
+            <description>Width of application cards in pixels.</description>
+        </key>
+        <key name="card-height" type="i">
+            <range min="60" max="300"/>
+            <default>110</default>
+            <summary>Card Height</summary>
+            <description>Height of application cards in pixels.</description>
+        </key>
+        <key name="active-card-glow" type="b">
+            <default>true</default>
+            <summary>Active Card Glow</summary>
+            <description>Draw a glow around the currently selected card.</description>
+        </key>
+        <key name="active-card-glow-size" type="i">
+            <range min="0" max="30"/>
+            <default>14</default>
+            <summary>Active Card Glow Size</summary>
+            <description>Size of the glow effect around the selected card.</description>
+        </key>
+        <key name="active-card-opacity" type="d">
+            <range min="0.1" max="1.0"/>
+            <default>0.75</default>
+            <summary>Active Card Opacity</summary>
+            <description>Opacity of the active card background highlight.</description>
+        </key>
+        <key name="card-border-radius" type="i">
+            <range min="4" max="32"/>
+            <default>16</default>
+            <summary>Card Border Radius</summary>
+            <description>Corner roundness of application icon cards.</description>
+        </key>
+        <key name="tint-unselected-cards" type="b">
+            <default>true</default>
+            <summary>Tint Unselected Cards</summary>
+            <description>Give unselected application cards a subtle ambient tint based on their own extracted icon color.</description>
+        </key>
+        <key name="unselected-card-opacity" type="d">
+            <range min="0.0" max="0.5"/>
+            <default>0.15</default>
+            <summary>Unselected Card Opacity</summary>
+            <description>Opacity of the ambient tint on inactive cards.</description>
+        </key>
+        <key name="icon-spacing" type="i">
+            <range min="4" max="32"/>
+            <default>12</default>
+            <summary>Icon Spacing</summary>
+            <description>Spacing between application cards in pixels.</description>
+        </key>
+        <key name="icon-size" type="i">
+            <range min="32" max="128"/>
+            <default>64</default>
+            <summary>Icon Size</summary>
+            <description>Preferred base size for application icons.</description>
+        </key>
+        <key name="first-change-window" type="b">
+            <default>true</default>
+            <summary>Select the previous item on open</summary>
+            <description>When the switcher opens, select the previously used application or window. When false, the current one stays selected.</description>
+        </key>
+        <key name="current-workspace-only" type="b">
+            <default>false</default>
+            <summary>Current Workspace Only</summary>
+            <description>The application switcher only shows applications with windows on the active workspace. The window switcher follows the GNOME setting org.gnome.shell.window-switcher current-workspace-only.</description>
+        </key>
+    </schema>
+</schemalist>

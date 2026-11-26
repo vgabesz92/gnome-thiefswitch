@@ -1,0 +1,28 @@
+/* ThiefSwitch. Colors and sizes are set inline from the extension settings. */
+
+/* Only our cards: the stock selection highlight would cover the inline tint.
+   Other switchers (input source, Ctrl+Alt+Tab) keep their default look. */
+.switcher-list .item-box.thiefswitch-item,
+.switcher-list .item-box.thiefswitch-item:hover,
+.switcher-list .item-box.thiefswitch-item:selected,
+.switcher-list .item-box.thiefswitch-item:highlighted,
+.switcher-list .item-box.thiefswitch-item:focus {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+
+.item-box.thiefswitch-item {
+    border-style: solid;
+    transition-duration: 160ms;
+}
+
+.thiefswitch-label {
+    font-weight: 600;
+    text-align: center;
+}
+
+.switcher-arrow.thiefswitch-arrow {
+    color: #ffffff;
+    transition-duration: 150ms;
+}

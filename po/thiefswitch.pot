@@ -1,0 +1,210 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the thiefswitch package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: thiefswitch\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 20:56+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:40
+msgid "Appearance"
+msgstr ""
+
+#: prefs.js:42
+msgid "Icon colors"
+msgstr ""
+
+#: prefs.js:43
+msgid "Colors extracted from the icons of running applications"
+msgstr ""
+
+#: prefs.js:45
+msgid "Color mode"
+msgstr ""
+
+#: prefs.js:46
+msgid "Which elements take the icon color"
+msgstr ""
+
+#: prefs.js:48
+msgid "Switcher window and selected card"
+msgstr ""
+
+#: prefs.js:49
+msgid "Selected card only"
+msgstr ""
+
+#: prefs.js:50
+msgid "Switcher window only"
+msgstr ""
+
+#: prefs.js:57
+msgid "Tint unselected cards"
+msgstr ""
+
+#: prefs.js:58
+msgid "Each card gets a faint tint from its own icon color"
+msgstr ""
+
+#: prefs.js:59
+msgid "Unselected card tint strength"
+msgstr ""
+
+#: prefs.js:60
+msgid "Opacity of the tint behind unselected icons"
+msgstr ""
+
+#: prefs.js:62
+msgid "Switcher window"
+msgstr ""
+
+#: prefs.js:63
+msgid "Size and style of the Alt+Tab popup"
+msgstr ""
+
+#: prefs.js:64
+msgid "Outer glow"
+msgstr ""
+
+#: prefs.js:65
+msgid "Glow around the popup in the color of the selected application"
+msgstr ""
+
+#: prefs.js:66
+msgid "Glow size"
+msgstr ""
+
+#: prefs.js:67
+msgid "Radius of the outer glow in pixels"
+msgstr ""
+
+#: prefs.js:68
+msgid "Background tint strength"
+msgstr ""
+
+#: prefs.js:69
+msgid "Opacity of the selected application’s color in the background"
+msgstr ""
+
+#: prefs.js:70
+msgid "Border width"
+msgstr ""
+
+#: prefs.js:71
+msgid "Corner radius"
+msgstr ""
+
+#: prefs.js:72
+msgid "Padding"
+msgstr ""
+
+#: prefs.js:73
+msgid "Distance between the cards and the edge of the popup"
+msgstr ""
+
+#: prefs.js:75
+msgid "Cards"
+msgstr ""
+
+#: prefs.js:77
+msgid "Selected card"
+msgstr ""
+
+#: prefs.js:78
+msgid "Highlight of the currently selected application"
+msgstr ""
+
+#: prefs.js:79
+msgid "Card glow"
+msgstr ""
+
+#: prefs.js:80
+msgid "Glow around the selected card"
+msgstr ""
+
+#: prefs.js:81
+msgid "Card glow size"
+msgstr ""
+
+#: prefs.js:82
+msgid "Card background opacity"
+msgstr ""
+
+#: prefs.js:83
+msgid "Card corner radius"
+msgstr ""
+
+#: prefs.js:85
+msgid "Card and icon size"
+msgstr ""
+
+#: prefs.js:86
+msgid "On small cards the label, the paddings and the icon shrink to fit the card."
+msgstr ""
+
+#: prefs.js:87
+msgid "Card width"
+msgstr ""
+
+#: prefs.js:87
+msgid "Width of application cards in pixels"
+msgstr ""
+
+#: prefs.js:88
+msgid "Card height"
+msgstr ""
+
+#: prefs.js:88
+msgid "Height of application cards in pixels"
+msgstr ""
+
+#: prefs.js:89
+msgid "Icon size"
+msgstr ""
+
+#: prefs.js:90
+msgid "Preferred icon size in pixels; smaller if the card does not fit it"
+msgstr ""
+
+#: prefs.js:91
+msgid "Card spacing"
+msgstr ""
+
+#: prefs.js:91
+msgid "Distance between neighboring cards"
+msgstr ""
+
+#: prefs.js:93
+msgid "Behavior"
+msgstr ""
+
+#: prefs.js:93
+msgid "Switching"
+msgstr ""
+
+#: prefs.js:94
+msgid "Select the previous item on open"
+msgstr ""
+
+#: prefs.js:95
+msgid "The previously used application or window is selected. When off, the current one stays selected."
+msgstr ""
+
+#: prefs.js:96
+msgid "Current workspace only"
+msgstr ""
+
+#: prefs.js:97
+msgid "The application switcher only shows applications with windows on the active workspace"
+msgstr ""

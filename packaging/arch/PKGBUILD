@@ -1,0 +1,43 @@
+# Maintainer: gabeszm
+#
+# Build with ./build.sh: it packs the sources into a tarball, updates the
+# checksum below and writes the package to dist/ in the repository root.
+
+pkgname=gnome-shell-extension-thiefswitch
+_uuid=thiefswitch@gabeszm
+pkgver=1
+pkgrel=1
+pkgdesc="Alt+Tab switcher tinted with the dominant color of each application's icon"
+arch=('any')
+license=('MIT')
+depends=('gnome-shell>=1:51')
+source=("thiefswitch-$pkgver.tar.gz")
+sha256sums=('e32d84a0c34109566177962553ff548d17b4cae66444debae4fe3b85030927d3')
+
+build() {
+    cd "thiefswitch-$pkgver"
+    mkdir -p locale
+    for po in po/*.po; do
+        msgfmt --check -o "locale/$(basename "$po" .po).mo" "$po"
+    done
+}
+
+package() {
+    cd "thiefswitch-$pkgver"
+
+    # A system-wide extension has no schemas/ or locale/ folder of its own:
+    # GNOME Shell then reads the schema and translations from /usr/share.
+    install -Dm644 -t "$pkgdir/usr/share/gnome-shell/extensions/$_uuid" \
+        metadata.json extension.js prefs.js stylesheet.css \
+        cardStyle.js colorThief.js colorUtils.js iconExtractor.js switcher.js
+
+    # Compiled by the glib2 pacman hook (glib-compile-schemas.hook).
+    install -Dm644 -t "$pkgdir/usr/share/glib-2.0/schemas" \
+        schemas/org.gnome.shell.extensions.thiefswitch.gschema.xml
+
+    for mo in locale/*.mo; do
+        install -Dm644 "$mo" "$pkgdir/usr/share/locale/$(basename "$mo" .mo)/LC_MESSAGES/thiefswitch.mo"
+    done
+
+    install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE
+}

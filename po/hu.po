@@ -1,0 +1,153 @@
+# Hungarian translation for ThiefSwitch.
+msgid ""
+msgstr ""
+"Project-Id-Version: thiefswitch\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Appearance"
+msgstr "Megjelenés"
+
+msgid "Icon colors"
+msgstr "Ikonszínek"
+
+msgid "Colors extracted from the icons of running applications"
+msgstr "A futó alkalmazások ikonjaiból kinyert színek"
+
+msgid "Color mode"
+msgstr "Színezési mód"
+
+msgid "Which elements take the icon color"
+msgstr "Mely elemek kapják meg az ikon színét"
+
+msgid "Switcher window and selected card"
+msgstr "Váltóablak és kijelölt kártya"
+
+msgid "Selected card only"
+msgstr "Csak a kijelölt kártya"
+
+msgid "Switcher window only"
+msgstr "Csak a váltóablak"
+
+msgid "Tint unselected cards"
+msgstr "Inaktív kártyák színezése"
+
+msgid "Each card gets a faint tint from its own icon color"
+msgstr "Minden kártya halvány árnyalatot kap a saját ikonjának színéből"
+
+msgid "Unselected card tint strength"
+msgstr "Inaktív kártyák színerőssége"
+
+msgid "Opacity of the tint behind unselected icons"
+msgstr "Az inaktív ikonok mögötti árnyalat átlátszatlansága"
+
+msgid "Switcher window"
+msgstr "Váltóablak"
+
+msgid "Size and style of the Alt+Tab popup"
+msgstr "Az Alt+Tab felugró ablak mérete és stílusa"
+
+msgid "Outer glow"
+msgstr "Külső ragyogás"
+
+msgid "Glow around the popup in the color of the selected application"
+msgstr "Fény a felugró ablak körül a kijelölt alkalmazás színében"
+
+msgid "Glow size"
+msgstr "Ragyogás mérete"
+
+msgid "Radius of the outer glow in pixels"
+msgstr "A külső fény sugara pixelben"
+
+msgid "Background tint strength"
+msgstr "Háttér színerőssége"
+
+msgid "Opacity of the selected application’s color in the background"
+msgstr "A kijelölt alkalmazás színének átlátszatlansága a háttérben"
+
+msgid "Border width"
+msgstr "Keretvastagság"
+
+msgid "Corner radius"
+msgstr "Sarokkerekítés"
+
+msgid "Padding"
+msgstr "Belső margó"
+
+msgid "Distance between the cards and the edge of the popup"
+msgstr "A kártyák és a felugró ablak széle közötti távolság"
+
+msgid "Cards"
+msgstr "Kártyák"
+
+msgid "Selected card"
+msgstr "Kijelölt kártya"
+
+msgid "Highlight of the currently selected application"
+msgstr "Az éppen kijelölt alkalmazás kiemelése"
+
+msgid "Card glow"
+msgstr "Kártya ragyogása"
+
+msgid "Glow around the selected card"
+msgstr "Fény a kijelölt kártya körül"
+
+msgid "Card glow size"
+msgstr "Kártya ragyogásának mérete"
+
+msgid "Card background opacity"
+msgstr "Kártya hátterének átlátszatlansága"
+
+msgid "Card corner radius"
+msgstr "Kártya sarokkerekítése"
+
+msgid "Card and icon size"
+msgstr "Kártya- és ikonméret"
+
+msgid "On small cards the label, the paddings and the icon shrink to fit the card."
+msgstr "Kis kártyáknál a felirat, a belső margók és az ikon a kártyához igazodva kisebb lesz."
+
+msgid "Card width"
+msgstr "Kártyaszélesség"
+
+msgid "Width of application cards in pixels"
+msgstr "Az alkalmazáskártyák szélessége pixelben"
+
+msgid "Card height"
+msgstr "Kártyamagasság"
+
+msgid "Height of application cards in pixels"
+msgstr "Az alkalmazáskártyák magassága pixelben"
+
+msgid "Icon size"
+msgstr "Ikonméret"
+
+msgid "Preferred icon size in pixels; smaller if the card does not fit it"
+msgstr "Az ikon kívánt mérete pixelben; kisebb lesz, ha nem fér el a kártyán"
+
+msgid "Card spacing"
+msgstr "Kártyák közötti térköz"
+
+msgid "Distance between neighboring cards"
+msgstr "Az egymás melletti kártyák távolsága"
+
+msgid "Behavior"
+msgstr "Működés"
+
+msgid "Switching"
+msgstr "Váltás"
+
+msgid "Select the previous item on open"
+msgstr "Az előző elem kijelölése megnyitáskor"
+
+msgid "The previously used application or window is selected. When off, the current one stays selected."
+msgstr "Megnyitáskor az előzőleg használt alkalmazás vagy ablak lesz kijelölve. Kikapcsolva az aktuális marad kijelölve."
+
+msgid "Current workspace only"
+msgstr "Csak az aktuális munkaterület"
+
+msgid "The application switcher only shows applications with windows on the active workspace"
+msgstr "Az alkalmazásváltó csak azokat az alkalmazásokat mutatja, amelyeknek ablaka van az aktív munkaterületen"

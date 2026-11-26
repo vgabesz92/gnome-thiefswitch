@@ -1,0 +1,7 @@
+# Build artifacts
+*.shell-extension.zip
+dist/
+schemas/gschemas.compiled
+packaging/arch/pkg/
+packaging/arch/src/
+*.pkg.tar.zst

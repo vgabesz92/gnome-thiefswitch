@@ -1,0 +1,11 @@
+{
+    "name": "ThiefSwitch",
+    "description": "Alt+Tab switcher that tints the popup and the selected card with the dominant color of each application's icon. Colors are extracted with the Color Thief MMCQ algorithm.",
+    "uuid": "thiefswitch@gabeszm",
+    "shell-version": [
+        "51"
+    ],
+    "settings-schema": "org.gnome.shell.extensions.thiefswitch",
+    "version": 1,
+    "gettext-domain": "thiefswitch"
+}
