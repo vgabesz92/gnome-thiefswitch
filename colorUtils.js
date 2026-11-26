@@ -115,9 +115,6 @@ export class ColorUtils {
      * have a large black, white or grey plate; a saturated color wins over it.
      */
     static selectBestDominantColor(palette) {
-        if (!palette || palette.length === 0)
-            return [80, 80, 80];
-
         const chromatic = [];
         palette.forEach((rgb, idx) => {
             if (!this.isAchromatic(...rgb)) {
@@ -152,7 +149,7 @@ export class ColorUtils {
 
     /** Builds the styling palette from an extracted [r, g, b] triplet. */
     static generatePalette(rgbArray) {
-        const [rawR, rawG, rawB] = rgbArray ?? [80, 80, 80];
+        const [rawR, rawG, rawB] = rgbArray;
         const base = this.enhanceColor(rawR, rawG, rawB);
         const {h, s, v} = this.rgbToHsv(base.r, base.g, base.b);
         const lighter = this.hsvToRgb(h, s * 0.75, Math.min(1.0, v * 1.25 + 0.1));

@@ -10,7 +10,7 @@ import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import GdkPixbuf from 'gi://GdkPixbuf';
 
-import {ColorThief} from './colorThief.js';
+import {paletteFromPixbuf} from './colorThief.js';
 import {ColorUtils} from './colorUtils.js';
 
 const CACHE_MAX_SIZE = 500;
@@ -91,8 +91,8 @@ export class IconColorExtractor {
                 ICON_EXTRACT_SIZE, ICON_EXTRACT_SIZE, GdkPixbuf.InterpType.BILINEAR);
         }
 
-        const colors = ColorThief.getPaletteFromPixbuf(pixbuf, count, 2);
-        return colors?.length ? colors : null;
+        const colors = paletteFromPixbuf(pixbuf, count, 2);
+        return colors.length ? colors : null;
     }
 
     _extractPixbuf(app) {

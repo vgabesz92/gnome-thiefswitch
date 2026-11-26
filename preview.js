@@ -45,7 +45,7 @@ function loadSettings() {
 const ThiefSwitchPreviewApp = GObject.registerClass(
 class ThiefSwitchPreviewApp extends Adw.Application {
     _init() {
-        super._init({application_id: 'org.gnome.ThiefSwitch.Preview'});
+        super._init({application_id: 'io.github.vgabesz92.ThiefSwitch.Preview'});
     }
 
     vfunc_activate() {

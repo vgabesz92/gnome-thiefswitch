@@ -6,6 +6,7 @@
         "51"
     ],
     "settings-schema": "org.gnome.shell.extensions.thiefswitch",
+    "url": "https://github.com/vgabesz92/gnome-thiefswitch",
     "version": 1,
     "gettext-domain": "thiefswitch"
 }

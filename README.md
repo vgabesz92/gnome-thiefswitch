@@ -9,7 +9,7 @@ GNOME Shell 51-en tesztelve. Az alkalmazásváltót (`switch-applications`) és 
 - Az ikon pixeleiből a kiegészítő 5 bites csatornánként (32 768 rekeszes) hisztogramot készít, és MMCQ-val öt színre bontja. Ha a leggyakoribb szín fekete, fehér vagy szürke (az ikon alaplapja), egy telítettebb szín kerül helyette előre.
 - A színt alkalmazásonként gyorsítótárazza. Az ikontéma váltásakor a gyorsítótár ürül.
 - A feliratok színét a kártya becsült hátteréhez választja: fehér vagy sötét, attól függően, melyiknek nagyobb a WCAG-kontrasztja. Világos ikonszínnél így sötét lesz a felirat.
-- Ha a kártyák nem férnek ki a képernyőn, a lista görgethető, és ilyenkor a széleken le is vágja őket.
+- Ha a kártyák nem férnek ki a képernyőn, a lista görgethetővé válik, és a széleinél levágja a kártyákat.
 
 ## Beállítások
 

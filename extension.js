@@ -28,7 +28,7 @@ export default class ThiefSwitchExtension extends Extension {
     }
 
     _patchAltTab() {
-        const settings = this._settings;
+        const extensionSettings = this._settings;
         const colorExtractor = this._colorExtractor;
 
         // The stock popups build their own switcher list in _init; it is
@@ -38,7 +38,7 @@ export default class ThiefSwitchExtension extends Extension {
                 original.apply(this, args);
                 this._switcherList.destroy();
                 const apps = Shell.AppSystem.get_default().get_running();
-                this._switcherList = new ThiefAppSwitcher(apps, this, settings, colorExtractor);
+                this._switcherList = new ThiefAppSwitcher(apps, this, extensionSettings, colorExtractor);
                 this._items = this._switcherList.icons;
             });
 
@@ -46,9 +46,10 @@ export default class ThiefSwitchExtension extends Extension {
             original => function (...args) {
                 original.apply(this, args);
                 this._switcherList.destroy();
+                // this._settings is the popup's org.gnome.shell.window-switcher.
                 const mode = this._settings.get_enum('app-icon-mode');
                 this._switcherList = new ThiefWindowSwitcher(
-                    this._getWindowList(), mode, this, settings, colorExtractor);
+                    this._getWindowList(), mode, this, extensionSettings, colorExtractor);
                 this._items = this._switcherList.icons;
             });
 
@@ -56,7 +57,7 @@ export default class ThiefSwitchExtension extends Extension {
         // current one stays selected on a forward switch.
         const keepCurrentSelected = original => function (backward, binding) {
             const forward = !backward && !binding.endsWith('-backward') && !binding.startsWith('switch-group');
-            if (forward && !settings.get_boolean('first-change-window')) {
+            if (forward && !extensionSettings.get_boolean('first-change-window')) {
                 this._select(0);
                 return;
             }

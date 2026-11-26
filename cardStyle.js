@@ -32,7 +32,7 @@ const SETTINGS_KEYS = {
  * Default background of the popup. Translucent popups are treated as if they
  * were drawn over this color when contrast is calculated.
  */
-export const NEUTRAL_BG = {r: 22, g: 22, b: 26};
+const NEUTRAL_BG = {r: 22, g: 22, b: 26};
 const NEUTRAL_BG_CSS = 'rgba(22, 22, 26, 0.85)';
 const UNTINTED_CARD = {color: {r: 255, g: 255, b: 255}, alpha: 0.05};
 
